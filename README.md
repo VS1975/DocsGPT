@@ -24,6 +24,27 @@ npm run dev
 
 The backend and worker must be running for live chat. The unchanged upstream instructions and technology stack are retained below. No deployment or runtime build is claimed by this branding patch.
 
+## Verification and known limitations
+
+- Reviewed the existing PR diff, imports, brand-asset references and license; a pattern scan of 139 original added lines found no apparent secrets (not a comprehensive security audit).
+- All 12 suggestion/service tests passed in an isolated Node.js test runner using the actual TypeScript sources and the assertions from the Vitest file (runner/import extensions adapted locally; full Vitest suite not run).
+- All eight modified locale files passed the repository's key-order/render rule and have the evidence-review placeholder.
+- Previous patch checks: nine JSON files, five SVG files and three isolated suggestion cases passed.
+- Frontend build, full type-check/lint, runtime and visual smoke test remain unverified. No screenshots are claimed. No recorded PR/push CI runs; cloud checkout failed with a certificate-chain error.
+- Live ingestion, embeddings and answers depend on the selected model and vector-store configuration. The starter is a prompt, not a fact-checking engine.
+
+## Configuration
+
+Copy the upstream `.env-template` as directed in the development guide. Relevant settings include `LLM_PROVIDER`, `API_KEY` (provider-dependent), `EMBEDDINGS_KEY` / `EMBEDDINGS_BASE_URL` (if using an external embedding service), `VECTOR_STORE` and `INTERNAL_KEY`. Configure PostgreSQL/Redis using the upstream source setup. Never commit secrets.
+
+## Roadmap
+
+1. Run the upstream frontend lint, Vitest and build checks.
+2. Verify the welcome screen and a document upload/query against a configured backend; capture genuine screenshots.
+3. Add a retrieval evaluation set and measure citation coverage and latency.
+
+See [PORTFOLIO.md](PORTFOLIO.md) for architecture, interview preparation and resume notes.
+
 ## Attribution and license
 
 This is an MIT-licensed modification of DocsGPT. The original copyright and [LICENSE](LICENSE) remain unchanged. Upstream documentation, credits and project history are preserved below.
