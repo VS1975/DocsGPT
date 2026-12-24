@@ -1579,7 +1579,7 @@
     "commentPlaceholder": "Lo que deba saber quien lo pide",
     "expiresAt": "Esta solicitud caduca el {{date}}.",
     "loadError": "No se pudo cargar esta solicitud",
-    "logoAlt": "DocsGPT",
+    "logoAlt": "DocuIntel AI",
     "missingDescription": "Puede que haya caducado o se haya cancelado, o que la dirección esté incompleta.",
     "missingTitle": "Este enlace no funciona",
     "notWaiting": "Esta solicitud ya no espera una decisión.",
@@ -1599,7 +1599,7 @@
     "accountDisabled": "Tu cuenta ha sido deshabilitada. Contacta a tu administrador.",
     "configLoadError": "No se pudo cargar la configuración de inicio de sesión.",
     "notAuthorized": "Tu cuenta no está autorizada para acceder a este espacio de trabajo. Inicia sesión con otra cuenta o contacta a tu administrador.",
-    "signInToContinue": "Inicia sesión para continuar en DocsGPT",
+    "signInToContinue": "Inicia sesión para continuar en DocuIntel AI",
     "signInWith": "Iniciar sesión con {{provider}}",
     "signInWithSSO": "Iniciar sesión con SSO",
     "signOut": "Cerrar sesión",
@@ -2805,6 +2805,7 @@
       "connect": "Conecta {{names}}",
       "continue": "Continúa con «{{name}}»",
       "createAgent": "Crea un agente para una tarea concreta",
+      "evidenceReview": "Revisa {{name}}: enumera las afirmaciones clave con citas y señala las que no tengan pruebas.",
       "label": "Sugerencias",
       "more": "más",
       "service": {
@@ -2820,7 +2821,7 @@
       "summarize": "Resume {{name}}"
     }
   },
-  "inputPlaceholder": "¿Cómo puede DocsGPT ayudarte?",
+  "inputPlaceholder": "¿Cómo puede DocuIntel AI ayudarte?",
   "language": "Español",
   "loading": "Cargando...",
   "manageAgents": "Administrar Agentes",
@@ -6780,7 +6781,7 @@
     "switcher": {
       "ariaLabel": "Cambiar de espacio de trabajo",
       "createTeam": "Crear equipo",
-      "logoAlt": "Logotipo de DocsGPT",
+      "logoAlt": "Logotipo de DocuIntel AI",
       "manageTeams": "Gestionar equipos"
     }
   },

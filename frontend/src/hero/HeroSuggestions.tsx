@@ -161,6 +161,16 @@ export default function HeroSuggestions({
           }),
           asks: true,
         };
+      case 'evidenceReview':
+        return {
+          key: `evidence-review-${suggestion.source.id}`,
+          icon: <FileText className={iconClass} />,
+          text: t('hero.suggestions.evidenceReview', {
+            name: suggestion.source.name,
+            ...names,
+          }),
+          asks: true,
+        };
       case 'compare':
         return {
           key: 'compare',

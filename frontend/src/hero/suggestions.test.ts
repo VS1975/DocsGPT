@@ -151,7 +151,10 @@ describe('buildHeroSuggestions', () => {
         hasAgents: true,
       }),
     );
-    expect(rows).toEqual([{ kind: 'summarize', source: handbook }]);
+    expect(rows).toEqual([
+      { kind: 'summarize', source: handbook },
+      { kind: 'evidenceReview', source: handbook },
+    ]);
   });
 
   it('continues only a recent, named chat without an agent', () => {

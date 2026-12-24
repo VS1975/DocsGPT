@@ -1534,7 +1534,7 @@
     "commentPlaceholder": "Was die anfragende Person wissen sollte",
     "expiresAt": "Diese Anfrage läuft am {{date}} ab.",
     "loadError": "Diese Anfrage konnte nicht geladen werden",
-    "logoAlt": "DocsGPT",
+    "logoAlt": "DocuIntel AI",
     "missingDescription": "Er ist vielleicht abgelaufen oder wurde abgebrochen, oder die Adresse ist unvollständig.",
     "missingTitle": "Dieser Link funktioniert nicht",
     "notWaiting": "Diese Anfrage wartet nicht mehr auf eine Entscheidung.",
@@ -1554,7 +1554,7 @@
     "accountDisabled": "Dein Konto wurde deaktiviert. Kontaktiere deinen Administrator.",
     "configLoadError": "Die Anmeldeeinstellungen konnten nicht geladen werden.",
     "notAuthorized": "Dein Konto ist für diesen Workspace nicht autorisiert. Melde dich mit einem anderen Konto an oder kontaktiere deinen Administrator.",
-    "signInToContinue": "Melde dich an, um mit DocsGPT fortzufahren",
+    "signInToContinue": "Melde dich an, um mit DocuIntel AI fortzufahren",
     "signInWith": "Mit {{provider}} anmelden",
     "signInWithSSO": "Mit SSO anmelden",
     "signOut": "Abmelden",
@@ -2698,6 +2698,7 @@
       "connect": "{{names}} verbinden",
       "continue": "„{{name}}“ fortsetzen",
       "createAgent": "Einen Agenten für eine bestimmte Aufgabe erstellen",
+      "evidenceReview": "Prüfe {{name}}: Liste zentrale Aussagen mit Quellenangaben auf und markiere unbelegte Aussagen.",
       "label": "Vorschläge",
       "more": "mehr",
       "service": {
@@ -2713,7 +2714,7 @@
       "summarize": "{{name}} zusammenfassen"
     }
   },
-  "inputPlaceholder": "Wie kann DocsGPT dir helfen?",
+  "inputPlaceholder": "Wie kann DocuIntel AI dir helfen?",
   "language": "Deutsch",
   "loading": "Wird geladen...",
   "manageAgents": "Agenten verwalten",
@@ -6521,7 +6522,7 @@
     "switcher": {
       "ariaLabel": "Arbeitsbereich wechseln",
       "createTeam": "Team erstellen",
-      "logoAlt": "DocsGPT-Logo",
+      "logoAlt": "DocuIntel AI-Logo",
       "manageTeams": "Teams verwalten"
     }
   },

@@ -1,3 +1,37 @@
+# DocuIntel AI
+
+<img src="frontend/src/assets/full-logo-b.svg" alt="DocuIntel AI" width="290">
+
+A document intelligence portfolio extension of [DocsGPT by Arc53 and contributors](https://github.com/arc53/DocsGPT), maintained in this fork by Varun Samiyani. It inherits document ingestion, retrieval, cited chat, agents and workspace management from upstream. Those capabilities are not original contributions of this fork.
+
+## Changes in this fork
+
+- Emerald and charcoal theme using the existing design tokens, original document/checkmark SVG logo, favicon, browser title, mobile header, sidebar label and welcome identity.
+- **Evidence review starter:** when exactly one ready document is selected, the home screen offers a focused prompt asking for key claims with citations and unsupported claims to be flagged. This uses the existing chat pipeline; it does not independently verify facts or guarantee grounding.
+- Updated localized starter text and a unit-test expectation covering the new suggestion.
+
+## Run from the source checkout
+
+Follow the existing [development guide](https://docs.docsgpt.cloud/Deploying/Development-Environment). Use Python 3.12, Node.js 22, PostgreSQL and Redis. Configure your own environment and model provider; never commit API keys. The upstream setup supports the source checkout; hosted upstream images may not contain this fork's UI changes.
+
+For frontend development, from a configured source checkout:
+
+```bash
+cd frontend
+npm install --include=dev
+npm run dev
+````
+
+The backend and worker must be running for live chat. The unchanged upstream instructions and technology stack are retained below. No deployment or runtime build is claimed by this branding patch.
+
+## Attribution and license
+
+This is an MIT-licensed modification of DocsGPT. The original copyright and [LICENSE](LICENSE) remain unchanged. Upstream documentation, credits and project history are preserved below.
+
+---
+
+## Original upstream README (DocsGPT)
+
 <h1 align="center">
   DocsGPT 🦖
 </h1>

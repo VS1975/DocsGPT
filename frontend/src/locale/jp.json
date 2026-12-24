@@ -1524,7 +1524,7 @@
     "commentPlaceholder": "依頼者に伝えたいこと",
     "expiresAt": "このリクエストの有効期限は {{date}} です。",
     "loadError": "このリクエストを読み込めませんでした",
-    "logoAlt": "DocsGPT",
+    "logoAlt": "DocuIntel AI",
     "missingDescription": "期限切れかキャンセル済みか、アドレスが不完全な可能性があります。",
     "missingTitle": "このリンクは使用できません",
     "notWaiting": "このリクエストはもう判断を待っていません。",
@@ -1544,7 +1544,7 @@
     "accountDisabled": "アカウントが無効化されています。管理者にお問い合わせください。",
     "configLoadError": "サインイン設定を読み込めませんでした。",
     "notAuthorized": "このアカウントにはこのワークスペースへのアクセス権がありません。別のアカウントでサインインするか、管理者にお問い合わせください。",
-    "signInToContinue": "続行するにはDocsGPTにサインインしてください",
+    "signInToContinue": "続行するにはDocuIntel AIにサインインしてください",
     "signInWith": "{{provider}}でサインイン",
     "signInWithSSO": "SSOでサインイン",
     "signOut": "サインアウト",
@@ -2665,6 +2665,7 @@
       "connect": "{{names}}を接続",
       "continue": "「{{name}}」の続き",
       "createAgent": "特定の作業用のエージェントを作成",
+      "evidenceReview": "{{name}}を確認し、主要な主張を引用付きで列挙し、裏付けのない主張を示してください。",
       "label": "おすすめ",
       "more": "その他",
       "service": {
@@ -2680,7 +2681,7 @@
       "summarize": "「{{name}}」を要約"
     }
   },
-  "inputPlaceholder": "DocsGPTはどのようにお手伝いできますか？",
+  "inputPlaceholder": "DocuIntel AIはどのようにお手伝いできますか？",
   "language": "日本語",
   "loading": "読み込み中...",
   "manageAgents": "エージェント管理",
@@ -6472,7 +6473,7 @@
     "switcher": {
       "ariaLabel": "ワークスペースを切り替え",
       "createTeam": "チームを作成",
-      "logoAlt": "DocsGPT ロゴ",
+      "logoAlt": "DocuIntel AI ロゴ",
       "manageTeams": "チームを管理"
     }
   },

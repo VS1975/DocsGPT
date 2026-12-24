@@ -294,6 +294,7 @@ export default function Hero({
   }) => void;
 }) {
   const [isDarkTheme] = useDarkTheme();
+  const { t } = useTranslation();
 
   return (
     <div className="text-foreground flex h-full w-full flex-col items-center justify-between">
@@ -303,7 +304,7 @@ export default function Hero({
           <img
             className="h-7 w-auto"
             src={isDarkTheme ? DocsGPTLogoWhite : DocsGPTLogo}
-            alt="DocsGPT"
+            alt={t('approval.logoAlt')}
           />
         </div>
         {/* Model Selector */}

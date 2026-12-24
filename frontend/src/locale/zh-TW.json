@@ -1524,7 +1524,7 @@
     "commentPlaceholder": "需要讓請求者知道的事",
     "expiresAt": "此請求將於 {{date}} 到期。",
     "loadError": "無法載入此請求",
-    "logoAlt": "DocsGPT",
+    "logoAlt": "DocuIntel AI",
     "missingDescription": "它可能已過期或被取消，或者網址不完整。",
     "missingTitle": "此連結無法使用",
     "notWaiting": "此請求已不再等待決定。",
@@ -1544,7 +1544,7 @@
     "accountDisabled": "您的帳戶已被停用。請聯絡您的管理員。",
     "configLoadError": "無法載入登入設定。",
     "notAuthorized": "您的帳戶未獲授權存取此工作區。請改用其他帳戶登入，或聯絡您的管理員。",
-    "signInToContinue": "登入以繼續使用 DocsGPT",
+    "signInToContinue": "登入以繼續使用 DocuIntel AI",
     "signInWith": "使用 {{provider}} 登入",
     "signInWithSSO": "使用 SSO 登入",
     "signOut": "登出",
@@ -2665,6 +2665,7 @@
       "connect": "連線 {{names}}",
       "continue": "繼續「{{name}}」",
       "createAgent": "為特定任務建立代理",
+      "evidenceReview": "審查{{name}}：列出關鍵主張及引用，並標記缺乏證據的主張。",
       "label": "建議",
       "more": "更多服務",
       "service": {
@@ -2680,7 +2681,7 @@
       "summarize": "摘要「{{name}}」"
     }
   },
-  "inputPlaceholder": "DocsGPT 如何幫助您？",
+  "inputPlaceholder": "DocuIntel AI 如何幫助您？",
   "language": "繁體中文（臺灣）",
   "loading": "載入中...",
   "manageAgents": "管理代理",
@@ -6472,7 +6473,7 @@
     "switcher": {
       "ariaLabel": "切換工作區",
       "createTeam": "建立團隊",
-      "logoAlt": "DocsGPT 標誌",
+      "logoAlt": "DocuIntel AI 標誌",
       "manageTeams": "管理團隊"
     }
   },

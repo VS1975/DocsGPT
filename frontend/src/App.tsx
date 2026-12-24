@@ -99,7 +99,7 @@ function AuthWrapper({ children }: { children: React.ReactNode }) {
       <div className="flex h-dvh flex-col items-center justify-center gap-6">
         <img
           src={isDarkTheme ? DocsGPTMarkWhite : DocsGPTMark}
-          alt="DocsGPT"
+          alt={t('approval.logoAlt')}
           className="h-14 w-auto"
         />
         <p className="text-foreground max-w-md px-6 text-center text-sm">
