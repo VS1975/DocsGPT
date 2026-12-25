@@ -271,7 +271,11 @@ describe('Hero suggestions', () => {
         { id: 'conn-1', connector_key: 'brave', status: 'connected' },
       ],
     });
-    expect(rowKeys()).toEqual(['summarize-s1', 'continue-c-1']);
+    expect(rowKeys()).toEqual([
+      'summarize-s1',
+      'evidence-review-s1',
+      'continue-c-1',
+    ]);
     // The text wraps rather than cuts, so no row carries a title tooltip.
     expect(rowFor('summarize-s1').querySelector('[title]')).toBeNull();
     expect(rowFor('summarize-s1').getAttribute('title')).toBeNull();
@@ -285,7 +289,7 @@ describe('Hero suggestions', () => {
     expect(trailing('continue-c-1').getAttribute('class')).toContain(
       'lucide-arrow-right',
     );
-    for (const key of ['summarize-s1', 'continue-c-1']) {
+    for (const key of ['summarize-s1', 'evidence-review-s1', 'continue-c-1']) {
       expect(trailing(key).getAttribute('class')).toContain('opacity-0');
       expect(trailing(key).getAttribute('class')).toContain(
         'pointer-coarse:opacity-100',
@@ -294,6 +298,10 @@ describe('Hero suggestions', () => {
     await act(async () => rowFor('summarize-s1').click());
     expect(handleQuestion).toHaveBeenCalledWith({
       question: 'hero.suggestions.summarize:Carrier Contracts 2026',
+    });
+    await act(async () => rowFor('evidence-review-s1').click());
+    expect(handleQuestion).toHaveBeenCalledWith({
+      question: 'hero.suggestions.evidenceReview:Carrier Contracts 2026',
     });
     await act(async () => rowFor('continue-c-1').click());
     expect(container.textContent).toContain('CHAT');

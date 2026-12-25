@@ -14,7 +14,7 @@ React, TypeScript, Vite, Redux Toolkit and Tailwind CSS frontend → Python Flas
 
 ## Verification and limitations
 
-12 existing/new suggestion and service assertions passed using Node's test runner with imports/runner adapted from Vitest. Eight locale files passed key-order and placeholder checks. Initial SVG/manifest checks passed. Full build, type-check, lint, Vitest, backend runtime and visual smoke test not verified; no CI runs recorded for the original PR head and cloud checkout failed with a certificate error. No live API or deployment used. The starter does not guarantee citation accuracy; provider configuration and retrieval quality determine output.
+Cloud production build and 25 focused frontend tests passed before the final regression fixes. Full lint passed (0 errors, 283 warnings). Full CI recorded 9,944 passed and 5 failed; the pending follow-up fixes those two suites and preserves PWA install invariants. All 43 tests across the four affected suites passed. Original install screenshots remain upstream DocsGPT assets, not customized app captures. Backend runtime, browser smoke tests and live APIs remain unverified; no deployment or paid API use is claimed.
 
 ## Interview questions
 

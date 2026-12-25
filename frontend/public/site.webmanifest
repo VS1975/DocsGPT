@@ -11,11 +11,50 @@
   "background_color": "#f3f8f5",
   "icons": [
     {
+      "src": "/docuintel-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/docuintel-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/docuintel-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/docuintel-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
       "src": "/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     }
   ],
-  "screenshots": []
+  "screenshots": [
+    {
+      "src": "/install-chat.png",
+      "sizes": "780x1620",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "A DocsGPT answer with citations from two documents"
+    },
+    {
+      "src": "/install-source.png",
+      "sizes": "780x1620",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "The original passage behind a citation in dark mode"
+    }
+  ]
 }

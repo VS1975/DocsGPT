@@ -22,16 +22,14 @@ npm install --include=dev
 npm run dev
 ````
 
-The backend and worker must be running for live chat. The unchanged upstream instructions and technology stack are retained below. No deployment or runtime build is claimed by this branding patch.
+The backend and worker must be running for live chat. The unchanged upstream instructions and technology stack are retained below. No deployment or live backend runtime is claimed.
 
 ## Verification and known limitations
 
-- Reviewed the existing PR diff, imports, brand-asset references and license; a pattern scan of 139 original added lines found no apparent secrets (not a comprehensive security audit).
-- All 12 suggestion/service tests passed in an isolated Node.js test runner using the actual TypeScript sources and the assertions from the Vitest file (runner/import extensions adapted locally; full Vitest suite not run).
-- All eight modified locale files passed the repository's key-order/render rule and have the evidence-review placeholder.
-- Previous patch checks: nine JSON files, five SVG files and three isolated suggestion cases passed.
-- Frontend build, full type-check/lint, runtime and visual smoke test remain unverified. No screenshots are claimed. No recorded PR/push CI runs; cloud checkout failed with a certificate-chain error.
-- Live ingestion, embeddings and answers depend on the selected model and vector-store configuration. The starter is a prompt, not a fact-checking engine.
+- Reviewed the original PR diff and assets; MIT license untouched. Earlier pattern scanning found no apparent secrets (not a comprehensive security audit).
+- Production Vite build and 25 focused frontend tests passed in cloud CI on the earlier customization. Full frontend lint passed with zero errors and 283 existing warnings.
+- Full frontend CI on commit `e0977368600c5f132e60f87d53dc3d2592a71f2f` reported 9,944 passing and five failing tests (one stale suggestion-row expectation and four PWA manifest invariants). The follow-up fixes now retain the original PWA install screenshots and their locale labels, provide normal and maskable PNG sizes rendered from the custom SVG, and verify the evidence-review row dispatches the expected prompt. All 43 tests across the four affected suites passed in cloud verification. Full CI on the follow-up is pending.
+- The install screenshots are original upstream DocsGPT assets, not captures of the customized application. No new application screenshots, live backend/API execution or deployment are claimed. Retrieval and provider quality determine output; the evidence-review prompt does not independently validate citations.
 
 ## Configuration
 
@@ -39,7 +37,7 @@ Copy the upstream `.env-template` as directed in the development guide. Relevant
 
 ## Roadmap
 
-1. Run the upstream frontend lint, Vitest and build checks.
+1. Complete the follow-up full frontend CI and verify live retrieval using a configured provider.
 2. Verify the welcome screen and a document upload/query against a configured backend; capture genuine screenshots.
 3. Add a retrieval evaluation set and measure citation coverage and latency.
 
