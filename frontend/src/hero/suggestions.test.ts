@@ -139,6 +139,34 @@ describe('buildHeroSuggestions', () => {
     expect(kinds(rows)).toEqual(['summarize', 'compare', 'service', 'connect']);
   });
 
+  it('offers evidence review for one ready source', () => {
+    expect(
+      kinds(
+        buildHeroSuggestions(
+          input({
+            selectedSources: [handbook],
+            hasSources: true,
+            hasAgents: true,
+          }),
+        ),
+      ),
+    ).toEqual(['summarize', 'evidenceReview']);
+  });
+
+  it('does not offer evidence review before ingestion finishes', () => {
+    expect(
+      kinds(
+        buildHeroSuggestions(
+          input({
+            selectedSources: [{ ...handbook, ingestStatus: 'processing' }],
+            hasSources: true,
+            hasAgents: true,
+          }),
+        ),
+      ),
+    ).toEqual([]);
+  });
+
   it('skips sources still processing or failed', () => {
     const rows = buildHeroSuggestions(
       input({
@@ -151,7 +179,10 @@ describe('buildHeroSuggestions', () => {
         hasAgents: true,
       }),
     );
-    expect(rows).toEqual([{ kind: 'summarize', source: handbook }]);
+    expect(rows).toEqual([
+      { kind: 'summarize', source: handbook },
+      { kind: 'evidenceReview', source: handbook },
+    ]);
   });
 
   it('continues only a recent, named chat without an agent', () => {

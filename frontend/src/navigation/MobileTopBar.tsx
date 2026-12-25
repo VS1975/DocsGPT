@@ -198,7 +198,13 @@ export default function MobileTopBar({
       );
     }
     if (actions.length === 0) {
-      if (!title) return null;
+      if (!title) {
+        return (
+          <span className="text-foreground truncate px-2 text-sm font-medium">
+            {t('approval.logoAlt')}
+          </span>
+        );
+      }
       return (
         <span
           data-testid="mobile-title"

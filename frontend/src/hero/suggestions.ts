@@ -28,6 +28,7 @@ export type HeroService = {
  */
 export type HeroSuggestion =
   | { kind: 'summarize'; source: HeroSource }
+  | { kind: 'evidenceReview'; source: HeroSource }
   | { kind: 'compare'; first: HeroSource; second: HeroSource }
   | { kind: 'service'; service: HeroService }
   | { kind: 'continue'; chat: { id: string; name: string } }
@@ -161,6 +162,8 @@ export function buildHeroSuggestions(
     (source) => source.id && !source.ingestStatus,
   );
   if (sources[0]) content.push({ kind: 'summarize', source: sources[0] });
+  if (sources.length === 1)
+    content.push({ kind: 'evidenceReview', source: sources[0] });
   if (sources[1])
     content.push({ kind: 'compare', first: sources[0], second: sources[1] });
   input.services

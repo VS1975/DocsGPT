@@ -563,6 +563,9 @@ export default function Navigation({ navOpen, setNavOpen }: NavigationProps) {
             )}
           </IconButton>
         </div>
+        <div className="text-muted-foreground px-4 py-1 text-xs font-medium">
+          {t('approval.logoAlt')}
+        </div>
         {/* The chat list and the section nav swap places here. Both stay
             mounted so the conversation list keeps its scroll position while
             the user is away in a section. */}

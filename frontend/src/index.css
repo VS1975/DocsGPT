@@ -458,11 +458,11 @@
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
-  --primary: #7d54d1;
+  --primary: #047857;
   --primary-foreground: #ffffff;
   /* Pressed/active toggle fill: a brand tint, so it shows on any surface
      (card, background, muted) and never reads as the neutral ghost hover. */
-  --secondary: #7d54d11a; /* primary at 10%; static, so no color-mix fallback */
+  --secondary: #0478571a; /* primary at 10%; static, so no color-mix fallback */
   --secondary-foreground: var(--primary);
   /* Link text. An alias: primary in light; the lighter secondary-foreground
      in dark, where primary as text is 3.45:1 on the background. */
@@ -486,7 +486,7 @@
   --info-foreground: #ffffff;
   --border: #d9d9d9;
   --input: var(--border);
-  --ring: #7d54d1;
+  --ring: #047857;
   /* Data series reuse brand and status colours: chart-1 is the brand, and a
      series with a meaning takes the matching token (failed = chart-5). */
   --chart-1: var(--primary);
@@ -494,7 +494,7 @@
   --chart-3: var(--success);
   --chart-4: var(--warning);
   --chart-5: var(--destructive);
-  --sidebar: #fbfbfb;
+  --sidebar: #f3f8f5;
   --sidebar-accent: #ececec;
   --answer-surface: #f6f6f6;
   --scrollbar-thumb: #e2e8f0;
@@ -506,22 +506,22 @@
 */
 
 .dark {
-  --background: #222327;
+  --background: #202a27;
   --foreground: #fafafa;
-  --card: #2b2c31;
+  --card: #283430;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
-  --primary: #8855f1; /* white text on it is 4.55:1 */
+  --primary: #047857; /* emerald action fill */
   --primary-foreground: #ffffff;
-  --secondary: #976af326; /* #976af3 (the lighter dark purple) at 15% */
-  /* A lighter primary: #976af3 on the tint is about 3:1, this is 4.4-5.6:1. */
-  --secondary-foreground: #b89cf8;
+  --secondary: #34d39926; /* emerald tint at 15% */
+  /* A lighter primary: #34d399 on the tint is about 3:1, this is 4.4-5.6:1. */
+  --secondary-foreground: #6ee7b7;
   /* 6.84:1 on background, 6.07:1 on card. */
   --link: var(--secondary-foreground);
-  --muted: #35363b;
+  --muted: #32413a;
   --muted-foreground: #a1a1a1;
-  --accent: #3e3f45;
+  --accent: #3b4b44;
   --accent-foreground: var(--foreground);
   --destructive: #dc2626;
   --destructive-foreground: #ffffff;
@@ -533,18 +533,18 @@
   --warning-foreground: #451a03;
   --info: #60a5fa;
   --info-foreground: #172554;
-  --border: #44454c;
+  --border: #46564f;
   --input: var(--border);
-  --ring: #976af3;
+  --ring: #34d399;
   /* Same aliases as :root, re-declared so they resolve to the dark values. */
   --chart-1: var(--primary);
   --chart-2: var(--info);
   --chart-3: var(--success);
   --chart-4: var(--warning);
   --chart-5: var(--destructive);
-  --sidebar: #161616;
-  --sidebar-accent: #222327;
-  --answer-surface: #2e303e;
+  --sidebar: #17201e;
+  --sidebar-accent: #202a27;
+  --answer-surface: #2b3933;
   --scrollbar-thumb: #949494;
   --scrollbar-thumb-hover: #f0f0f0;
 }

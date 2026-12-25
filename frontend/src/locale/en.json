@@ -1555,7 +1555,7 @@
     "commentPlaceholder": "Anything the requester should know",
     "expiresAt": "This request expires on {{date}}.",
     "loadError": "Couldn't load this request",
-    "logoAlt": "DocsGPT",
+    "logoAlt": "DocuIntel AI",
     "missingDescription": "It may have expired or been cancelled, or the address is incomplete.",
     "missingTitle": "This link doesn't work",
     "notWaiting": "This request is no longer waiting for a decision.",
@@ -1575,7 +1575,7 @@
     "accountDisabled": "Your account has been disabled. Contact your administrator.",
     "configLoadError": "Couldn’t load the sign-in settings.",
     "notAuthorized": "Your account isn't authorized to access this workspace. Sign in with a different account or contact your administrator.",
-    "signInToContinue": "Sign in to continue to DocsGPT",
+    "signInToContinue": "Sign in to continue to DocuIntel AI",
     "signInWith": "Sign in with {{provider}}",
     "signInWithSSO": "Sign in with SSO",
     "signOut": "Sign out",
@@ -2719,6 +2719,7 @@
       "connect": "Connect {{names}}",
       "continue": "Continue \"{{name}}\"",
       "createAgent": "Create an agent for a specific job",
+      "evidenceReview": "Review {{name}}: list key claims with citations and flag claims without supporting evidence.",
       "label": "Suggestions",
       "more": "more",
       "service": {
@@ -2734,7 +2735,7 @@
       "summarize": "Summarize {{name}}"
     }
   },
-  "inputPlaceholder": "How can DocsGPT help you?",
+  "inputPlaceholder": "How can DocuIntel AI help you?",
   "language": "English",
   "loading": "Loading...",
   "manageAgents": "Manage Agents",
@@ -6542,7 +6543,7 @@
     "switcher": {
       "ariaLabel": "Switch workspace",
       "createTeam": "Create team",
-      "logoAlt": "DocsGPT logo",
+      "logoAlt": "DocuIntel AI logo",
       "manageTeams": "Manage teams"
     }
   },
