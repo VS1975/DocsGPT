@@ -141,21 +141,29 @@ describe('buildHeroSuggestions', () => {
 
   it('offers evidence review for one ready source', () => {
     expect(
-      kinds(buildHeroSuggestions(input({
-        selectedSources: [handbook],
-        hasSources: true,
-        hasAgents: true,
-      }))),
+      kinds(
+        buildHeroSuggestions(
+          input({
+            selectedSources: [handbook],
+            hasSources: true,
+            hasAgents: true,
+          }),
+        ),
+      ),
     ).toEqual(['summarize', 'evidenceReview']);
   });
 
   it('does not offer evidence review before ingestion finishes', () => {
     expect(
-      kinds(buildHeroSuggestions(input({
-        selectedSources: [{ ...handbook, ingestStatus: 'processing' }],
-        hasSources: true,
-        hasAgents: true,
-      }))),
+      kinds(
+        buildHeroSuggestions(
+          input({
+            selectedSources: [{ ...handbook, ingestStatus: 'processing' }],
+            hasSources: true,
+            hasAgents: true,
+          }),
+        ),
+      ),
     ).toEqual([]);
   });
 
